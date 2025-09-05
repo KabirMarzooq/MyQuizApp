@@ -1,0 +1,628 @@
+-- phpMyAdmin SQL Dump
+-- version 5.2.1
+-- https://www.phpmyadmin.net/
+--
+-- Host: 127.0.0.1
+-- Generation Time: Dec 19, 2024 at 03:09 PM
+-- Server version: 10.4.32-MariaDB
+-- PHP Version: 8.1.25
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+
+--
+-- Database: `signup`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `exam`
+--
+
+CREATE TABLE `exam` (
+  `id` int(11) NOT NULL,
+  `questions` varchar(1500) NOT NULL,
+  `opt_a` varchar(500) NOT NULL,
+  `opt_b` varchar(500) NOT NULL,
+  `opt_c` varchar(500) NOT NULL,
+  `opt_d` varchar(500) NOT NULL,
+  `right_answer` varchar(500) NOT NULL,
+  `subjects` varchar(50) NOT NULL,
+  `topic` varchar(500) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `exam`
+--
+
+INSERT INTO `exam` (`id`, `questions`, `opt_a`, `opt_b`, `opt_c`, `opt_d`, `right_answer`, `subjects`, `topic`) VALUES
+(8, '    The main aim of a summary is to ', 'None of the above.', 'give away the entire plot.', 'draw the reader’s interest or to recap the important events in a work.', 'include all the details of the main literature.', 'C', 'English', 'Comprehension and Summary'),
+(9, 'In attempting comprehension questions, it is advisable to', 'go through your questions first before reading the passage', 'read the passage first before going through the question', 'skip the questions and read the passage only.', 'none of the above.', 'B', 'English', 'Comprehension and Summary'),
+(10, '   In comprehension, the concept of discourse and its language are within the', 'None of the above.', 'Understanding levels of the examiners.', 'Technical level of the passage.', 'Vocabulary level of the candidates.', 'C', 'English', 'Comprehension and Summary'),
+(11, 'Which of the following is not a comprehension question ?', 'Inferential Questions.', 'Literal Questions.', 'Critical Questions.', 'Analytical Questions.', 'D', 'English', 'Comprehension and Summary'),
+(12, ' What is the first step in drafting a summary ?', ' Draw from your memory to write the story.', 'Review your summary by comparing it to the main work', 'Identify the main ideas in the article.', 'Thoroughly read through the main text.', 'D', 'English', 'Comprehension and Summary'),
+(13, 'The __ should rest in peace according to Ngozi’s explanation', 'Corpse.', 'Personality.', 'Soul of the departed.', 'Body.', 'C', 'English', 'Reading Text'),
+(14, 'What time of day did Natasha insist Salim should visit?', 'Evening.', 'Afternoon.', 'Morning.', 'Night.', 'D', 'English', 'Reading Text'),
+(15, ' The __ should temper justice with mercy according to salma’s plea.', 'Professor Dabo.', 'Examination Malpractice and Ethics Committee.', 'Dr. Kabir .', 'Vice Chancellor.', 'B', 'English', 'Reading Text'),
+(16, '  Who was the last person to deal with Alhaji Adamu’s son according to the chapter?', 'Zaki.', 'Labaran.', 'Gumuzu.', 'Talle.', 'A', 'English', 'Reading Text'),
+(17, '  What advice did Teemah give to Omar regarding his new smartphone?', 'To play games.', 'To give it to her.', 'To use it carefully.', 'To sell it.', 'B', 'English', 'Reading Text'),
+(18, 'The __ should not judge a book by it’s cover.', 'Protagonist’s Husband.', 'Hakimi.', 'Quiet one.', 'Omar.', 'A', 'English', 'Reading Text'),
+(19, 'What is the acronym for the board that issued Omar’s admission letter?', 'NABTEB.', 'NECO .', 'WAEC.', 'JAMB.', 'D', 'English', 'Reading Text'),
+(20, 'What was the main reason the protagonist’s husband went to Dr. Samjohn?', 'To invite him for dinner.', 'To seek medical advice.', 'To discuss a community issue.', 'To apologize on behalf of his wife.', 'D', 'English', 'Reading Text'),
+(21, ' The young lecturer who engaged salma in conversation turned out to be?', 'The registration officer.', 'A policeman.', 'A student.', 'The cleaner.', 'A', 'English', 'Reading Text'),
+(22, '  Who is the person that Tomiwa replaced on the blind date?', 'Labaran.', 'Ngozi.', 'Salma.', 'Ada.', 'C', 'English', 'Reading Text'),
+(23, 'Which of the following is not a form of a verb?', 'Perfect.', 'Infinitive.', 'Progressive.', 'Adjective.', 'D', 'English', 'Word Classes'),
+(24, 'Which of the following verbs is an auxiliary verb?', 'Play', 'Have ', 'Run', 'Eat', 'B', 'English', 'Word Classes'),
+(25, 'Which of the following is not a function of an adverb?', 'Modifying another adverb.', 'Modifying a preposition.', 'Modifying a verb.', 'Modifying an adjective.', 'B', 'English', 'Word Classes'),
+(26, '  What is the plural form of the noun ‘child’?', 'Child’s.', 'Childs.', 'Children.', 'Childes.', 'C', 'English', 'Word Classes'),
+(27, 'Which of the following is not a type of noun?', 'Action noun.', 'Concrete noun.', 'Abstract noun.', 'Proper noun.', 'A', 'English', 'Word Classes'),
+(28, 'Which of the following sentences correctly uses a pronoun?', 'They enjoys playing soccer.', 'She is a good writer.', 'It’s is raining.', 'He like’s he’s dog.', 'B', 'English', 'Word Classes'),
+(29, 'Which of the following sentences uses a non-count noun correctly?', 'He gave me some information.', 'I have many advices for you.', 'She has many luggages.', 'The house has new furnitures.', 'A', 'English', 'Word Classes'),
+(30, 'Which of the following sentences is not correct due to the omission of a preposition?', 'I am going school.', 'I am going to the market.', 'I am sitting on the chair.', 'I placed the book on the table.', 'A', 'English', 'Word Classes'),
+(31, '  What is the function of a noun in this sentence: ‘Stacy killed a snake last night.’', 'Object of a verb.', 'Object of a preposition.', 'Subject of a verb.', 'Subject compliment.', 'C', 'English', 'Word Classes'),
+(32, '  Which of the following sentences is grammatically incorrect due to the addition of ‘-ing’ to a state-of-being verb?', 'I am eating.', 'I am playing.', 'I am knowing you for the first time.', 'I am running.', 'C', 'English', 'Word Classes'),
+(33, 'The following is true about an adverbial phrase except', 'It is headed by an adverb.', 'It can modify a verb, an adjective, or another adverb', 'It is usually premodified by adjectives.', 'It performs the same function of modifying verbs, ', 'C', 'English', 'Phrases and Clauses'),
+(35, 'What is a finite clause?', 'A clause that contains a subject and a non-finite ', 'A clause that does not contain a verb.', 'A clause that does not contain a subject.', 'A clause that contains a subject and a finite verb', 'D', 'English', 'Phrases and Clauses'),
+(36, '  What is a clause in English grammar?', 'A group of words without a subject or predicate.', 'A single word that expresses a complete thought.', 'A group of words that does not express a complete ', 'A group of words with a subject and a predicate.', 'D', 'English', 'Phrases and Clauses'),
+(37, '  Which of the following is a subordinate clause?', 'Because he was involved in the crisis.', 'Joy will go late to school.', 'The football match has ended.', 'Dr Okoro is good at lecturing students.', 'A', 'English', 'Phrases and Clauses'),
+(38, '  Which of the following is a non-finite clause?', 'The boy failed his exam again.', 'The football match has ended.', 'Dr Okoro is good at lecturing students.', 'Having done my assignment, I went for a stroll.', 'D', 'English', 'Phrases and Clauses'),
+(39, '  Which of the following is a main clause?', 'Ever since I bought an umbrella.', 'Because he was involved in the crisis.', 'The boy failed his exam again.', 'When it is four o’clock.', 'C', 'English', 'Phrases and Clauses'),
+(40, '  Which of the following is not a function of a Noun phrase?', 'As subject of the verb.', 'As direct object.', 'As indirect object.', 'As verb complement.', 'C', 'English', 'Phrases and Clauses'),
+(41, '  Which of the following is not a type of phrase?', 'Noun Phrase.', 'Adverbial Phrase.', 'Verb Phrase.', 'Sentence Phrase.', 'D', 'English', 'Phrases and Clauses'),
+(42, '  What is the headword in a Verb Phrase?', 'A main/lexical verb.', 'An auxiliary verb.', 'A pronoun.', 'A preposition.', 'A', 'English', 'Phrases and Clauses'),
+(43, ' Which of the following statements about a prepositional phrase is correct?', 'It consists of a preposition, its object, and any ', 'It always ends with a preposition.', 'It cannot function as an adverbial.', 'Nouns and its equivalents cannot function as the p', 'A', 'English', 'Phrases and Clauses'),
+(44, '  Which of the following sentences correctly applies the rule of subject and object concord?', 'Everybody knows their names.', 'Everyone know his or her name.', 'Everyone knows his or her name.', 'Everybody know their names.', 'A', 'English', 'Concord'),
+(45, '  Which of the following sentences correctly applies the rule of the principle of proximity?', 'If james fails his examination, his teachers, his parents, his friends or john is to be blame.', 'If james fails his examination, his teachers, his parents, his friends or I is to be blame.', 'If james fails his examination, his teachers, his parents, his friends or I are to be blame.', 'If james fails his examination, his teachers, his parents, his friends or john are to be blame.', 'D', 'English', 'Concord'),
+(46, '  Which of the following sentences correctly applies the rule of ‘ many – a concord’?', 'Many a girl are here.', 'Many a candidates speak bad English expressions.', 'Many a girls are here.', 'Many a candidate speaks bad English expressions.', 'C', 'English', 'Concord'),
+(47, '  Which of the following sentences correctly applies the rule of accompaniment concord?', 'Mary, as well as her friends, is beautiful.', 'The little kids alongside their parents are here.', 'The little kids alongside their parents is here.', 'Mary, as well as her friends, are beautiful.', 'D', 'English', 'Concord'),
+(48, '  Which of the following sentences correctly applies the rule of more than concord?', 'More than one oranges are here.', 'More than two apples are here.', 'More than two apples is here.', 'More than one oranges is here.', 'B', 'English', 'Concord'),
+(49, '  Which of the following sentences correctly applies the rule of  subject and verb concord?', 'The girls go to school every day.', 'Everybody knows their name.', 'She go to the market every day.', 'The boys plays football.', 'A', 'English', 'Concord'),
+(50, '  Which of the following sentences correctly applies the rule of parenthesis concord?', 'The manager, not many of his workers, is here now.', 'The teacher, not her students are in the class.', 'The manager, not many of his workers, is here now.', 'The teacher, not her students is in the class.', 'B', 'English', 'Concord'),
+(51, '  Which of the following sentences correctly applies the rule of mandative subjunctive concord?', 'The board has recommend that the manager resigns.', 'It has been suggested that he go away.', 'It has been suggested that he goes away.', 'I pray that God helps me on my upcoming examinatio', 'B', 'English', 'Concord'),
+(52, '  Which of the following sentences correctly applies the rule of national concord?', 'The audience is partial in their judgement of the winner.', 'Our club meet ones in a week.', 'The audience are partial in their judgement of the winner.', 'Our club meets ones in a week.', 'A', 'English', 'Concord'),
+(53, '  Which of the following sentences correctly applies the rule of ‘a pair of’ concord?', 'A pair of scissors lies on the table.', 'A pair of trousers lies on the bed.', 'A pair of trousers lie on the bed.', 'A pair of scissors lie on the table.', 'D', 'English', 'Concord'),
+(54, '  What is the question tag for the sentence ‘I am the boss here’,?', 'amn’t I?', 'am I?', 'isn’t it?', 'aren’t I?', 'D', 'English', 'Question Tags'),
+(55, '  What is the question tag for the sentence ‘Collins hasn’t had it fine with his boss today,’?', 'has he?', 'hasn’t he?', 'doesn’t he?', 'does he?', 'A', 'English', 'Question Tags'),
+(56, ' What does the idiom ‘A bird in the hand is worth two in the bush’ mean?', 'Birds are valuable.', 'It is better to have something small and certain than the possibility of something greater that may never materialize.', 'It is better to have something in the bush than in the hand.', 'It is better to have two things than one.', 'B', 'English', 'Question Tags'),
+(57, '  What does the idiom ‘Go down in flames’ mean?', 'To fail dramatically.', 'To be in love.', 'To be angry.', 'To be successful.', 'A', 'English', 'Question Tags'),
+(58, ' What does the idiom ‘A bird in the hand is worth two in the bush’ mean?', 'It is better to have something small and certain than the possibility of something greater that may never materialize.', 'It is better to have something in the bush than in the hand.', 'Birds are more valuable in the hand than in the bush', 'It is better to have two things than one.', 'A', 'English', 'Question Tags'),
+(59, '  What does the idiom ‘Throw caution to the wind’ mean?', 'To approach a situation without sense or carefulness.', 'To be cautious.', 'To throw something into the wind.', 'To be careful.', 'A', 'English', 'Question Tags'),
+(60, '  What is the question tag for the sentence “The royal family hardly go to the market,”?', 'does they?', 'don’t they?', 'do they?', 'doesn’t they?', 'C', 'English', 'Question Tags'),
+(61, '  What is the question tag for the sentence “The amateurs are recording their work,”?', 'are they?', 'isn’t it?', 'aren’t we?', 'aren’t they?', 'D', 'English', 'Question Tags'),
+(62, '  What does the idiom ‘Every cloud has a silver lining’ mean?', 'Both B and C.', 'Every bad situation has a good aspect.', 'Good things can result from bad things.', 'Every cloud is silver.', 'A', 'English', 'Question Tags'),
+(63, '  What does the idiom ‘Cut corners’ mean?', 'To be precise.', 'To achieve something hastily or inexpensively by omitting necessary steps.', 'To be careful.', 'To be lazy.', 'B', 'English', 'Question Tags'),
+(64, '  Which of the following words is stressed on the ante-penultimate syllable?', 'Absolutism.', 'Communication.', 'Miscellaneous.', 'Inadequate.', 'A', 'English', 'Oral Forms'),
+(65, '  Which of the following words has the vowel sound /i:/?', 'door.', 'sea.', 'fit.', 'cod.', 'B', 'English', 'Oral Forms'),
+(66, 'Which of the following words is stressed on the penultimate syllable?', 'abSURD.', 'comMUnicate.', 'compreHENsion.', 'ACtive.', 'C', 'English', 'Oral Forms'),
+(67, '  Which of the following words has the consonant sound /d3/?', 'jug', 'tap', 'van', 'man', 'A', 'English', 'Oral Forms'),
+(68, '  Which of the following sentences has the emphatic stress on the word ‘EXCITING’?', 'Was last week’s football training very exciting?', 'Was last week’s football match very dull?', 'Was yesterday’s football match very exciting?', 'Was last week’s tennis match very exciting?', 'B', 'English', 'Oral Forms'),
+(69, '  What type of vowel sound is /I∂/? ', 'Diphthong.', 'None of the above.', 'Monophthongs.', 'Consonant.', 'A', 'English', 'Oral Forms'),
+(70, ' Which of the following words has the consonant sound /b/?', 'Bad.', 'Guy.', 'Neat.', 'Doll.', 'A', 'English', 'Oral Forms'),
+(71, '  What type of vowel sound is /aI/?', 'Both Monophthong and Diphthong.', 'Diphthong.', 'Neither Monophthong and Diphthong.', 'Monophthong.', 'B', 'English', 'Oral Forms'),
+(72, '  Which of the following words has the vowel sound /u/?', 'Book.', 'Far.', 'Sun.', 'Door.', 'A', 'English', 'Oral Forms'),
+(73, '  The stress in the word ‘PROJECT’ changes differs when it is a noun from when it is a verb.', 'True', 'False', 'Nil', 'Nil', 'A', 'English', 'Oral Forms'),
+(74, '  Which of the following is not an external user of accounting information?', 'Lenders of the company.', 'The Regulatory Authorities.', 'The management of the company.', 'The customers of the company.', 'D', 'Accounting', 'Introduction to Accounting'),
+(75, '   The primary aim of Book Keeping is to clearly show how the transactions emanate and how they are recorded in the subsidiary records or books of original entry.', 'True', 'False', 'Nil', 'Nil', 'A', 'Accounting', 'Introduction to Accounting'),
+(76, '  What is the first stage of the accounting system?', 'Classifying.', 'Creating.', 'Recording.', 'Summarizing.', 'B', 'Accounting', 'Introduction to Accounting'),
+(77, 'Which of the following statements about Financial Accounting is correct?', 'Financial Accounting is not used to make major economic decisions.', 'Financial Accounting does not rely on Book-Keeping', 'Financial Accounting was developed in Italy in the 14th Century.', 'Financial Accounting is not concerned with reporting financial performance and financial position of an entity.', 'C', 'Accounting', 'Introduction to Accounting'),
+(78, 'The underlying purpose of accounting is to Provide financial information True or False?', 'True', 'False', 'Nil', 'Nil', 'A', 'Accounting', 'Introduction to Accounting'),
+(79, '    Who introduced the preparation of  profit and loss account(income statement) at yearly interval?', 'Simeon Steven.\n', 'Survey.', 'Rev Luca Paciolo.\n', 'Commune of Genoa.', 'C', 'Accounting', 'Introduction to Accounting'),
+(80, 'What is the primary aim of Book Keeping?', 'To present financial information to external users.', 'To record raw basic data in the source documents.', 'To analyze financial data.', 'To make major economic decisions.', 'B', 'Accounting', 'Introduction to Accounting'),
+(81, '  Who introduced the preparation of  profit and loss account(income statement) at yearly interval?', 'Survey.', 'Simeon Steven.', 'Commune of Genoa.', 'Rev Luca Paciolo.', 'D', 'Accounting', 'Introduction to Accounting'),
+(82, '  Who is considered as the father of double entry system in accounting?', 'Rev Luca Paciolo.', 'Simeon Steven.', 'Nil', 'Nil', 'C', 'Accounting', 'Introduction to Accounting'),
+(83, 'Which farm tool is commonly used for cutting small trunks and pegs?', 'Cutlass', 'Shovel', 'Mattock', 'Hand Fork', 'A', 'Agriculture', 'Simple Farm Tools'),
+(84, 'What is the first stage of the accounting system?', 'Creating.', 'Summarizing.', 'Recording.', 'Classifying.', 'A', 'Accounting', 'Introduction to Accounting'),
+(85, 'What is the main difference between Receipts and Payments Account and Income and Expenditure Account?', 'Income and Expenditure Account records only cash transactions, while Receipts and Payments Account takes into account amounts owing and owed at the end of the period.', 'Both accounts record only cash transactions.', 'There is no difference between the two.', 'Receipts and Payments Account records only cash transactions, while Income and Expenditure Account takes into account amounts owing and owed at the end of the period.', 'D', 'Accounting', 'Account For Not Profit Making'),
+(86, '    The purpose of a Balance Sheet in a non-profit organization is to show the financial position of the organization.', 'Nil.', 'Nil.', 'True.', 'False.', 'C', 'Accounting', 'Account For Not Profit Making'),
+(87, '  Which of the following is NOT a type of final account of not-for-profit entities?', 'Trading Account.', 'Statement of Cash Flows.', 'Statement of Financial Position.', 'Income and Expenditure Account.', 'A', 'Accounting', 'Account For Not Profit Making'),
+(88, '  What is the equivalent of the Income and Expenditure Account of a not-for-profit entity in a profit-making entity?', 'Statement of Financial Position.', 'Receipts and Payments Account.', 'Trading Account.', 'Statement of Profit or Loss.', 'D', 'Accounting', 'Account For Not Profit Making'),
+(89, '  The two main types of accounts that a non-profit organization typically maintains are Receipts and Payments Account, and', 'Trading Account.', 'Income and Expenditure Account', 'Statement of Financial Position.', 'Statement of Profit or Loss.', 'C', 'Accounting', 'Account For Not Profit Making'),
+(90, '  A non-profit organization received donations amounting to $50,000, membership fees of $20,000, and incurred expenses of $40,000 during the year. Calculate the surplus or deficit for the year.', 'Nil', 'Nil', 'Nil', 'Nil', 'D', 'Accounting', 'Account For Not Profit Making'),
+(91, '  What is the purpose of a Bar Statement of Profit or Loss in a not-for-profit entity?', 'To record the capital of the entity.', 'To record the total expenditure of the entity.', 'To record the profit or loss from the bar activities.', 'To record the total income of the entity.', 'B', 'Accounting', 'Account For Not Profit Making'),
+(92, '  A non-profit organization has total assets worth $500,000 and liabilities of $200,000. Calculate the capital fund of the organization.', 'Nil', 'Nil', 'Nil', 'Nil', 'B', 'Accounting', 'Account For Not Profit Making'),
+(93, '  What does the Accumulated Fund represent in a not-for-profit entity?', 'The capital of the entity.', 'The net profit of the entity.', 'The total assets of the entity.', 'The total liabilities of the entity.', 'B', 'Accounting', 'Account For Not Profit Making'),
+(94, 'Non-profit organization do not need to prepare financial statements.', 'True.', 'Nil', 'Nil', 'False.', 'D', 'Accounting', 'Account For Not Profit Making'),
+(95, '  Which of the following statements about the correction of errors in financial accounting is correct?', 'Errors should be corrected at the end of the accounting period.', 'Errors should be corrected by the person who made the error.', 'Errors should not be corrected as they do not affect the financial statements.', 'Errors should be corrected as soon as they are discovered.', 'D', 'Accounting', 'Correction Of Errors'),
+(96, '  What is the purpose of a suspense account in financial accounting?', 'To record transactions that are not related to the business.', 'To record transactions that are not yet completed.', 'To record transactions that are not yet approved.', 'To record transactions that cannot be posted due to lack of information?', 'C', 'Accounting', 'Correction Of Errors'),
+(97, '  A company discovered that a purchase of $2000 from a supplier was recorded as $200. How will this error be corrected in the suspense account? ………………………… and Credit Suspense $1800', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'B', 'Accounting', 'Correction Of Errors'),
+(98, '  To temporarily hold discrepancies in the trial balance is known as ?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Correction Of Errors'),
+(99, '  What is the impact of not correcting errors on the financial statements?', 'It leads to inaccurate financial statements.', 'It leads to understatement of liabilities.', 'All of the above.', 'It leads to overstatement of assets', 'A', 'Accounting', 'Correction Of Errors'),
+(100, '  A company discovered that a sales return of $300 was not recorded. How will this error be corrected in the suspense account? Debit Sales Returns $300, Credit Suspense $300', 'True.', 'False.', 'Nil.', 'Nil.', 'B', 'Accounting', 'Correction Of Errors'),
+(101, '  A company discovered an error of $500 which was debited to the rent account instead of the rates account. How will this error be corrected in the suspense account? Debit Rates $500 and', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Correction Of Errors'),
+(102, '  Which of the following is true about the correction of errors except', 'Errors should be corrected as soon as they are discovered.', 'Errors do not affect the financial statements.', 'Errors can lead to inaccurate financial statements.', 'Errors can be corrected using a suspense account.', 'A', 'Accounting', 'Correction Of Errors'),
+(103, 'A suspense account is used to correct errors that affect the trial balance.', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Correction Of Errors'),
+(104, '  Which of the following errors can be corrected using a suspense account?', 'Errors of omission.', 'Errors of commission.', 'All of the above.', 'Errors of principle.', 'C', 'Accounting', 'Correction Of Errors'),
+(105, '  A method of depreciation that results in higher depreciation expense during the earlier years of an asset’s life and lower depreciation expense in the later years is called double declining balance method.', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Depreciation of Fixed Assets'),
+(106, '  A company purchases a machine for $20,000. It has a useful life of 5 years. Calculate the depreciation for the first year using the double declining balance method.', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'D', 'Accounting', 'Depreciation of Fixed Assets'),
+(107, 'Depreciation is?', 'The expected disposal value of the asset at the end of its expected useful life.', 'The cost of an asset less its residual value.', 'The systematic allocation of the depreciable amount of an asset over its useful life.', 'The reduction in the value of an asset due to wear and tear.', 'D', 'Accounting', 'Depreciation of Fixed Assets'),
+(108, '  Calculate the annual depreciation using the straight-line method for a machine purchased for $500,000 with a salvage value of  $50,000 and a useful life of 10 years.', '$55,000.', '$45,000.', '$60,000.', '$50,000.', 'A', 'Accounting', 'Depreciation of Fixed Assets'),
+(109, '  A method of calculating depreciation by dividing the difference between an asset’s cost and its expected salvage value by the number of years it is expected to be used is', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'C', 'Accounting', 'Depreciation of Fixed Assets'),
+(110, '  Which of the following is not a cause of depreciation?', 'Inadequacy.', 'Physical deterioration.', 'Obsolescence.', 'Inflation.', 'C', 'Accounting', 'Depreciation of Fixed Assets'),
+(111, '  Which of the following statements about the reducing balance method of depreciation is correct?', 'An equal amount of depreciation  is charged  in each accounting period over the useful life of the non-current asset.', 'The book value of a non-current asset at the beginning of the year is multiplied by a fixed percentage to determine the depreciation for the accounting year.', 'The depreciation is calculated to the nearest month.', 'The depreciation amount is computed by dividing the original cost of the non-current asset less estimated residual value by the useful life of the asset.', 'A', 'Accounting', 'Depreciation of Fixed Assets'),
+(112, 'Depreciation is a non-cash expense.', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Depreciation of Fixed Assets'),
+(113, '  What is the carrying amount at the end of 2026 for a plant purchased for Le250, 000, 000 and depreciated at 20% per annum using the reducing balance method?', 'Le102,400,000.', 'Le200,000,000.', 'Le81,920,000.', 'Le168,080,000.', 'D', 'Accounting', 'Depreciation of Fixed Assets'),
+(114, '  What is the rule of double entry for Real Accounts?', 'Debit when there are no changes, Credit when there are additions.', 'Debit when there are additions, Credit when there are disposals.', 'Debit when there are disposals, Credit when there are additions.', 'Debit when there are additions, Credit when there are no changes.', 'D', 'Accounting', 'Principle Of Double Entry'),
+(115, '  If a business purchases equipment for $5,000 on credit, how would this transaction be recorded in the ledger according to the principle of double entry? Debit Equipment $5,000, Credit Accounts Payable $5,000', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Principle Of Double Entry'),
+(116, '  What is the purpose of ledger accounts?', 'They serve as the means of keeping permanent records of assets, liabilities, income, expenses and owner’s equity.', 'They provide relevant information that is required to prepare the statement of profit or loss and the statement of financial position.', 'All of the above.', 'They give the origin of every transaction and the parties involved.', 'C', 'Accounting', 'Principle Of Double Entry'),
+(117, 'The total of all debits in the ledger must equal the total of all credits.', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Principle Of Double Entry'),
+(118, '  What are the three main classifications of accounts?', 'Real Accounts, Public Accounts, Nominal Accounts.', 'Real Accounts, Personal Accounts, Nominal Accounts.', 'Private  Accounts, Personal Accounts, Nominal Accounts.', 'Real Accounts, Personal Accounts, Public Accounts.', 'A', 'Accounting', 'Principle Of Double Entry'),
+(119, '  A company sells goods for $2,000 cash. How would this transaction impact the ledger? Debit Cash $2,000 and Credit: ………………….', '$0', '$2,000', '$4,000', '$22,000', 'B', 'Accounting', 'Principle Of Double Entry'),
+(120, '  What does the principle of double entry state?', 'For every debit entry, there must be a corresponding credit entry and vice versa.', 'For every credit entry, there must be a corresponding debit entry.', 'None of the above.', 'For every debit entry, there must be a corresponding debit entry.', 'A', 'Accounting', 'Principle Of Double Entry'),
+(121, '  A business pays off a $1,000 debt. How much this transaction be recorded in the ledger? Debit Cash $1,000, Credit Accounts Payable $1,000', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Principle Of Double Entry'),
+(122, '  Every financial transaction has equal and opposite effects in at least two different accounts. This is a principle of', 'Book Keeping.', 'Ledger.', 'Double Entry.', 'Accounting.', 'C', 'Accounting', 'Principle Of Double Entry'),
+(123, '  Which of the following is not a type of ledger?', 'Sales Ledger.', 'Purchases Ledger.', 'Public Ledger.', 'Private Ledger.', 'D', 'Accounting', 'Principle Of Double Entry'),
+(124, '  A company purchased inventory as follows: 200 units at $10, 300 units at $12, and 400 units at $15. If the company uses LIFO method for stock valuation, what is the closing stock, if 500 units were sold?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'B', 'Accounting', 'Stock Valuation'),
+(125, '  Which of the following methods can only be used when an item of inventory is individually distinguishable and of high value?', 'Specific identification method.', 'Weighted Average Method (WAC).', 'None of the above.', 'First-in-first-out method (FIFO).', 'A', 'Accounting', 'Stock Valuation'),
+(126, '  Which of the following methods of inventory valuation reflects recent costs and provides a realistic value of the inventory balance recognized in the statement of financial position?', 'None of the above.', 'Specific identification method.', 'Weighted Average Method (WAC).', 'First-in-first-out method (FIFO).', 'B', 'Accounting', 'Stock Valuation'),
+(127, '  Which of the following methods of inventory valuation computes the cost of goods sold per unit by dividing the number of the total cost of goods available for sale by the number of units of the goods available for sale?', 'Weighted Average Method (WAC).', 'Specific identification method.', 'First-in-first-out method (FIFO).', 'None of the above.', 'A', 'Accounting', 'Stock Valuation'),
+(128, '    A company purchased inventory as follows: 200 units at $10, 300 units at $12, and 400 units at $15. If the company uses FIFO method for stock valuation, what is the closing stock, if 500 units were sold?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Stock Valuation'),
+(129, '  Which of the following methods of inventory valuation is based on the assumption that the first goods acquired are first sold?', 'None of the above.', 'Specific identification method.', 'Weighted Average Method (WAC).', 'First-in-first-out method (FIFO).', 'D', 'Accounting', 'Stock Valuation'),
+(130, '    A company purchased inventory as follows: 200 units at $10, 300 units at $12, and 400 units at $15. If the company uses WAC method for stock valuation, what is the closing stock, if 500 units were sold?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'C', 'Accounting', 'Stock Valuation'),
+(131, '  Which of the following methods of inventory valuation produces different closing inventory, hence they produce different profits?', 'All of the above.', 'Specific identification method.', 'First-in-first-out method (FIFO).', 'Weighted Average Method (WAC).', 'A', 'Accounting', 'Stock Valuation'),
+(132, 'The LIFO method of stock valuation results in a higher net income during periods of rising prices.', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Stock Valuation'),
+(133, 'The FIFO method of stock valuation results in a higher ending inventory value during periods of rising prices.', 'True.', 'False.', 'Nil.', 'Nil.', 'B', 'Accounting', 'Stock Valuation'),
+(134, '  Which of the following errors does not affect the agreement of the Trial Balance?', 'Errors of extracting the wrong figure from the ledger to the Trial Balance.', 'Arithmetic/casting errors in balancing ledger accounts.', 'Listing a debit balance to the credit side of the Trial Balance.', 'Error of omission.', 'C', 'Accounting', 'Trial Balance'),
+(135, '  What is the total of the debit side of a trial balance if the credit side totals $50,000 and the balance is $5,000 in favour of the debit side?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'D', 'Accounting', 'Trial Balance'),
+(136, '  The following is true about Trial Balance except', 'It is used by the external auditor to trace items with significant balances to schedule and source documents.', 'It is a mere list of balance and not an account.', 'It facilitates preparation of the final accounts.', 'It indicates errors such as omission, principles and reversal of entries.', 'B', 'Accounting', 'Trial Balance'),
+(137, '  What is the primary purpose of a Trial Balance in financial accounting?', 'To record all the transactions of the business.', 'To calculate the net profit or loss of the business.', 'To check the arithmetical accuracy of entries in the ledger.', 'To prepare the balance sheet of the business.', 'C', 'Accounting', 'Trial Balance'),
+(138, 'If a trial balance does not balance, it always means there are errors in the ledger accounts.', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Trial Balance'),
+(139, 'A trial balance only includes revenue and expense accounts.', 'True.', 'False.', 'Nil.', 'Nil.', 'B', 'Accounting', 'Trial Balance'),
+(140, '  A company’s trial balance shows a total of $100,000 on the debit side and $90,000 on the credit side. What is the balance?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'C', 'Accounting', 'Trial Balance'),
+(141, '  Which of the following statements about a Trial Balance is correct?', 'A balanced trial balance signifies the correctness of a trial balance.', 'A Trial Balance indicates errors such as omission, principles and reversal entries.', 'A Trial Balance is usually prepared at the beginning of an accounting period.', 'A Trial Balance is a mere list of balance and not an account.', 'B', 'Accounting', 'Trial Balance'),
+(142, '  If a company’s trial balance shows a total of $70,000 on the debit side and $80,000 on the credit side, what is the balance?', '$5,000', '$70,000', '$10,000', '$50,000.', 'C', 'Accounting', 'Trial Balance'),
+(143, '  Which of the following errors affect the agreement of the Trial Balance?', 'Complete reversal of entries.', 'Incorrect lifting of opening balances into the trial balance.', 'Errors of original entry.', 'Error of commission.', 'B', 'Accounting', 'Trial Balance'),
+(144, '  If a company has a cash balance of $5,000 and makes a cash payment of $3,000, what is its new cash balance?', '$3,000', '$2,000', '$4,000', '$8,000', 'B', 'Accounting', 'Cash Book'),
+(145, '  If a company has cash receipts of $10,000 and cash payments of $8,000, what is its cash balance?', '$18,000', '$8,000', '$2,000', '$28,000', 'C', 'Accounting', 'Cash Book'),
+(146, '  What is a cash payment?', 'None of the above.', 'Any amount of money that is received by the company.', 'Any amount of money that is paid out by the company.', 'The difference between cash receipts and cash payments.', 'C', 'Accounting', 'Cash Book'),
+(147, '  The cash payment side of the cash book is credited when cash is received.   True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Cash Book'),
+(148, '  The cash book is used to record all cash receipts and _______.', 'Cash Payments.', 'Cash Balance.', 'Cash Transactions.', 'None of the above.', 'A', 'Accounting', 'Cash Book'),
+(149, '  What is a cash receipt?', 'Any amount of money that is received by the company.', 'The difference between cash receipts and cash payments.', 'None of the above.', 'Any amount of money that is paid out by the company.', 'A', 'Accounting', 'Cash Book'),
+(150, '  The cash book is a journal book of original entry.', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Cash Book'),
+(151, '  What is the cash balance?', 'Any amount of money that is received by the company.', 'The difference between cash receipts and cash payments.', 'All of the above.', 'Any amount of money that is paid out by the company.', 'B', 'Accounting', 'Cash Book'),
+(152, '  What are the main types of cash books?', 'Triple column and quadruple column.', 'Single column, double column and three column.', 'Cash receipts journal and cash disbursements journal.', 'None of the above.', 'B', 'Accounting', 'Cash Book'),
+(153, '  What is the purpose of a cash book?', 'To record all cash receipts and payments.', 'All of the above.', 'To prepare the company’s financial statements.', 'To track the company’s cash flow.', 'A', 'Accounting', 'Cash Book'),
+(154, '  Data processing is the process of converting data into ____.', 'More Data.', 'Raw Facts.', 'Information.', 'Data.', 'C', 'Accounting', 'Introduction to Data Processing'),
+(155, '  The two main types of data processing are batch and real processing.', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Introduction to Data Processing'),
+(156, '  The purpose of data processing is to provide information ', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Introduction to Data Processing'),
+(157, '  The three main steps in the data processing cycle are data storage, data retrieval, data manipulation.   True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'B', 'Accounting', 'Introduction to Data Processing'),
+(158, '  What is the definition of data processing?', 'The process of retrieving data from a computer system.', 'The process of transmitting data from one computer system to another.', 'The process of storing data in a computer system.', 'The process of converting raw data into meaningful information.', 'D', 'Accounting', 'Introduction to Data Processing'),
+(159, '  What is the difference between data and information?', 'None of the above.', 'Data is qualitative, while information is quantitative.', 'Data is raw and unorganized, while information is organized and meaningful.', 'Data is subjective, while information is objective.', 'C', 'Accounting', 'Introduction to Data Processing'),
+(160, '  What are the two main types of data processing?', 'All of the above.', 'Batch and real time.', 'Centralized and decentralized.', 'Manual and automated.', 'A', 'Accounting', 'Introduction to Data Processing'),
+(161, '  What are the three main steps in the data processing cycle?', 'All of the above.', 'Input, processing, and output.', 'Data storage, data retrieval, and data manipulation.', 'Data collection, data preparation, and data analysis.', 'D', 'Accounting', 'Introduction to Data Processing'),
+(162, '  What is the purpose of data processing?', 'To provide information to decision-makers.', 'To improve efficiency and productivity.', 'To reduce costs.', 'All of the above.', 'D', 'Accounting', 'Introduction to Data Processing'),
+(163, '  The difference between data and information is that data is raw and organized, while information is unorganized and meaningful. True or False', 'True.', 'False.', 'Nil.', 'Nil.', 'B', 'Accounting', 'Introduction to Data Processing'),
+(164, '  What is the purpose of FRC in public and private sector Accounting?', 'To determine market competitiveness.', 'Ensuring compliance with financial reporting requirements.', 'To attract private sector investments.', 'To minimize government expenditures.', 'D', 'Accounting', 'Public Sector Accounting'),
+(165, '  Public Sector Accounting often deals with restricted funds, which are earmarked for specific purposes and have legal constraints on their use. True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Public Sector Accounting'),
+(166, '  The primary purpose of Public Sector Accounting is to promote transparency and accountability in the use of public funds. True or False', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Public Sector Accounting'),
+(167, '  In  Public Sector Accounting, what is the primary focus when it comes to financial reporting?', 'Transparency and accountability.', 'Market competition.', 'Regulatory compliance.', 'Profit maximization.', 'A', 'Accounting', 'Public Sector Accounting'),
+(168, '  Public Sector Accounting emphasizes on Cash basis, which means recording transactions when they occur, rather than when cash is received or paid. True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Public Sector Accounting'),
+(169, '  Public Sector Accounting often involves the use of ____ funds, which are designated for specific purposes.', 'General.', 'Enterprise.', 'Capital.', 'Restricted.', 'D', 'Accounting', 'Public Sector Accounting'),
+(170, '  Which organization is responsible for setting accounting standards for government entities in Nigeria?', 'FASB (Financial Accounting Standards Board).', 'SEC (Securities and Exchange Commission).', 'FRC (Financial Reporting Council).', 'GASB (Governmental Accounting Standards Board).', 'B', 'Accounting', 'Public Sector Accounting'),
+(171, '  What is the primary purpose of Public Sector Accounting?', 'Ensuring accountability and transparency.', 'Attracting private sector investments.', 'Maximizing profit.', 'Reducing government regulations.', 'C', 'Accounting', 'Public Sector Accounting'),
+(172, '  A local government collects property taxes totaling $4,000,000 during the fiscal year. They estimate that 3% of the taxes will be uncollectible. Calculate the estimated uncollectible amount.', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'C', 'Accounting', 'Public Sector Accounting'),
+(173, '  A government agency had a budget allocation of $2,000,000 for the year. By the end of the year, they had spent $1,500,000. Calculate the remaining budget balance.', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Public Sector Accounting'),
+(174, '  In a business purchase transaction, what is often included in the due diligence process?', 'Employee contracts.', 'Future business strategy.', 'Customer testimonials.', 'Personal financial statements.', 'A', 'Accounting', 'Purchase Of Business'),
+(175, '  In a business purchase agreement, what is typically the responsibility of the buyer?', 'Paying off the seller’s personal debts.', 'Transferring ownership of intellectual property.', 'Settling employee disputes.', 'Ensuring the business is sold as a going concern.', 'D', 'Accounting', 'Purchase Of Business'),
+(176, '  In a business purchase agreement, the buyer is typically responsible for ensuring that the business is sold as a business entity and continues its operation.', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Purchase Of Business'),
+(177, '  Which type of financing involves the buyer of a business paying for the purchase in installments over time, often with interest?', 'Angel financing.', 'Debt financing.', 'Grant financing.', 'Debt financing.', 'D', 'Accounting', 'Purchase Of Business'),
+(178, '  When purchasing a business, which of the following is a common method of valuation?', 'Historical cost valuation.', 'Asset-based valuation.', 'Liquidation value valuation.', 'Market value valuation.', 'B', 'Accounting', 'Purchase Of Business'),
+(179, '  During due diligence, the potential buyer reviews various documents, including employee contracts and Personal financial statements to access the risks and opportunities associated with the purchase. True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Purchase Of Business'),
+(180, '  A common method of valuation used in the purchase of business is Asset-based valuation, which calculates the worth of the business’s assets and liabilities. True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Purchase Of Business'),
+(181, '  Debt financing in the purchase of a business involves the buyer making payments in installments with interest over a period of time. True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Purchase Of Business'),
+(182, '  What is the primary reason for conducting a business valuation before a purchase?', 'To assess the business financial health and worth.', 'To determine the seller’s favorite color.', 'To negotiate the purchase price.', 'To obtain a bank loan for the purchase.', 'A', 'Accounting', 'Purchase Of Business'),
+(183, '  The primary reason for conducting a business valuation before a purchase is to assess the business’s worth and financial health? True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Purchase Of Business'),
+(184, '  In double-entry accounting, each transaction is recorded as a debit in one account and a debit in another account. True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'B', 'Accounting', 'The Ledger'),
+(185, '  What is the purpose of balancing a Ledger Account?', 'To check for errors and ensure debits equal credits.', 'To prepare the income statement.', 'To calculate the total equity of a business.', 'To ensure all entries are in alphabetical order.', 'B', 'Accounting', 'The Ledger'),
+(186, '  A Ledger Account is a fundamental tool in accounting used to record _________ transactions.', 'Business.', 'Cash.', 'Credit or Debit.', 'Asset and Expense', 'A', 'Accounting', 'The Ledger'),
+(187, '  In Ledger Account, debits are used to represent increases in asset and expense accounts. True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'The Ledger'),
+(188, '  In double-entry accounting, how are transactions recorded in Ledger Accounts?', 'As neither debits nor credits.', 'As both debits and credits.', 'Only as credits.', 'Only as debits', 'B', 'Accounting', 'The Ledger'),
+(189, '  To ensure accuracy, a ledger Account must be balanced after recording transactions to verify that the debits and credits are equal.', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'The Ledger'),
+(190, '  Which Ledger Account is used to track the amounts a business owes to its suppliers?', 'Cash Account.', 'Accounts Payable.', 'Revenue Account. ', 'Accounts Receivable.', 'B', 'Accounting', 'The Ledger'),
+(191, '  What is the primary purpose of a Ledger Account in accounting?', 'To prepare financial statements.', 'To calculate depreciation.', 'To record business transactions.', 'To manage employee salaries.', 'A', 'Accounting', 'The Ledger'),
+(192, '  Which of the following types of Ledger Accounts is used to record a business’s assets?', 'Asset accounts.', 'Liability accounts. ', 'Equity accounts.', 'Revenue accounts.', 'A', 'Accounting', 'The Ledger'),
+(193, '  The Ledger Account for Accounts Payable is used to track the amounts a business owes to its suppliers. True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'The Ledger'),
+(194, '  If a company has assets of $100,000 and liabilities of $60,000, what is its equity?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'B', 'Accounting', 'Company Account'),
+(195, '  If a company has revenue of $200,000 and expenses $150,000, what is its net income?', '$200,000', '$350,000', '$50,000', '$150,000', 'C', 'Accounting', 'Company Account'),
+(196, '  The company’s assets are equal to its liabilities plus equity.  True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'B', 'Accounting', 'Company Account'),
+(197, '  The balance sheet is a snapshot of the company’s financial position at a specific point in time, typically the end of the accounting period. True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Company Account'),
+(198, '  The profit and loss account shows the company’s income and expenses over a period of time, typically one year. True or False?', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Accounting', 'Company Account'),
+(199, '  What is the profit and loss account?', 'A financial statement that shows the company’s income and expenses over a period of time.', 'None of the above.', 'A financial  statement that shows the company’s cash inflows and outflows over a period of time.', 'A financial statement that shows the company’s asset’s, liabilities, and equity at a specific point in time.', 'A', 'Accounting', 'Company Account'),
+(200, '  What are the three main types of company accounts?', 'Trial balance, ledger, and journal.', 'None of the above.', 'Income statement, statement of financial position, and statement of cash flows.', 'Balance sheet, profit and loss account, and cash flow statement.', 'D', 'Accounting', 'Company Account'),
+(201, '  What is the balance sheet?', 'A financial statement that shows the company’s asset’s, liabilities, and equity at a specific point in time.', 'A financial  statement that shows the company’s cash inflows and outflows over a period of time.', 'None of the above.', 'A financial statement that shows the company’s income and expenses over a period of time.', 'A', 'Accounting', 'Company Account'),
+(202, '  What is the main purpose of company accounts?', 'To assist the company in making financial decisions.', 'To comply with legal and regulatory requirements.', 'To provide information to shareholders and other stakeholders about the company’s financial performance.', 'All of the above.', 'C', 'Accounting', 'Company Account'),
+(203, '  What is the cash flow statement?', 'None of the above.', 'A financial statement that shows the company’s income and expenses over a period of time.', 'A financial statement that shows the company’s asset’s, liabilities, and equity at a specific point in time.', 'A financial  statement that shows the company’s cash inflows and outflows over a period of time.', 'D', 'Accounting', 'Company Account'),
+(204, '  In a 2-for-1 stock split, if an investor initially holds 100 shares at $50 each, how many shares will they have after the split, and what will be the new price per share?', '100 share at $100 each.', '200 share at $200 each.', '50 share at $25 each.', '50 share at $100 each.', 'A', 'Accounting', 'Issue Of Shares'),
+(205, '  When a company issues new shares to raise capital, it is known as', 'Dividend.', 'Stock Split.', 'Share Issue.', 'Share Buyback.', 'C', 'Accounting', 'Issue Of Shares'),
+(206, '  When method of issuing shares allows existing shareholders to purchase additional shares in proportion to their current ownership?', 'Public Offering.', 'Private Placement.', 'Rights Issue.', 'Bonus Issue.', 'B', 'Accounting', 'Issue Of Shares'),
+(207, '  A company declares a dividend of $1.50 per share on its 10,000 preferred shares. Calculate the total dividend payout.', '$5,000', '$10,000', '$3,000', '$15,000', 'D', 'Accounting', 'Issue Of Shares'),
+(208, '  If a company issues 5,000 common shares at a par value of $10 each and receives a total of $60,000, calculate the premium per share.', '$2.00.', '$60,000.', '$10.00.', '$5.00.', 'A', 'Accounting', 'Issue Of Shares');
+INSERT INTO `exam` (`id`, `questions`, `opt_a`, `opt_b`, `opt_c`, `opt_d`, `right_answer`, `subjects`, `topic`) VALUES
+(209, '  If a company’s earnings per share(EPS) is $3, and it pays out 40% of its earnings as dividends, calculate the annual dividend per share for an investor holding 200 shares.', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'B', 'Accounting', 'Issue Of Shares'),
+(210, '  What is the primary purpose of issuing preferred shares over common shares?', 'Price Appreciation.', 'Dividend preference.', 'Liquidation Preference.', 'Voting Rights.', 'D', 'Accounting', 'Issue Of Shares'),
+(211, '  A company issues 1,000 bonus shares for every 10 shares held by existing shareholders. If an investor holds 30 shares before the bonus issue, how many bonus shares will they receive?', '1000 Bonus Shares.', '3000 Bonus Shares.', '10 Bonus Shares.', '3030 Bonus Shares.', 'B', 'Accounting', 'Issue Of Shares'),
+(212, '  Company XYZ wants to raise $500,000 by issuing new shares. If the issue price per share is $25, calculate how many shares they need to issue.', '10,000 Shares.', '500,000 Shares.', '20,000 Shares.', '30,000 Shares.', 'C', 'Accounting', 'Issue Of Shares'),
+(213, '  If a company issues 10,000 new shares at a price of $20 per share, how much capital will it raise?', '$200,000.', '$100,000.', '$2,000,000.', '$20,000.', 'A', 'Accounting', 'Issue Of Shares'),
+(214, 'Which of the following is NOT an importance of agriculture?', 'Source of foreign exchange', 'Generation of income for farmers', 'Development of technology', 'Provision of food', 'C', 'Agriculture', 'Meaning And Importance Of Agriculture'),
+(215, 'What is the origin of the word \"agriculture\"?', 'From the Greek word \"agros\"', 'From the Latin words \"agric\" and \"culture\"', 'From the word \"agriculture\"', 'From the Latin word \"cultura\"', 'A', 'Agriculture', 'Meaning And Importance Of Agriculture'),
+(216, 'Which of the following is a characteristic of commercial agriculture?', 'Production primarily for family consumption', 'Large capital investment', 'Low yield of production', 'Use of simple tools and implements', 'B', 'Agriculture', 'Meaning And Importance Of Agriculture'),
+(217, 'What is the main characteristic of subsistence agriculture?', 'Production for family consumption.', 'Use of modern tools and implements.', 'Large-scale production.', 'Production primarily for sale.', 'A', 'Agriculture', 'Meaning And Importance Of Agriculture'),
+(218, '_agriculture uses complex and modern tools and implements?', 'Commercial.', 'Subsistence.', 'Intensive.', 'Extensive.', 'A', 'Agriculture', 'Meaning And Importance Of Agriculture'),
+(219, 'Commercial agriculture leads to specialization of labour. True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Meaning And Importance Of Agriculture'),
+(220, 'What is the primary definition of agriculture?', 'The cultivation of crops for personal use', 'The study of soil and its properties', 'The production of crops and animals for man\'s use and\nindustrial purposes\n', 'The preservation of natural resources', 'C', 'Agriculture', 'Meaning And Importance Of Agriculture'),
+(221, '\"subsistence agriculture\" focuses on providing food. True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Meaning And Importance Of Agriculture'),
+(222, 'What type of agriculture requires a large capital investment?', 'Intensive.', 'Commercial.', 'Extensive.', 'Subsistence.', 'B', 'Agriculture', 'Meaning And Importance Of Agriculture'),
+(223, 'What type of agriculture focuses on producing food primarily for family consumption?', 'Subsistence.', 'Extensive.', 'Commercial.', 'Intensive.', 'A', 'Agriculture', 'Meaning And Importance Of Agriculture'),
+(224, 'In which land tenure system does a farmer buy a piece of land for agriculture, making it their personal property?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'B', 'Agriculture', 'Agricultural Laws And Reforms'),
+(225, 'What is the Land Use Decree in Nigeria also known as?', 'Land Tenure Act', 'Land Use Act of 1978', 'Land Acquisition Act', 'Land Ownership Decree', 'B', 'Agriculture', 'Agricultural Laws And Reforms'),
+(226, 'How long can individuals use a piece of land under the Land Use Decree before it reverts to the government? ', '50 yrs.', '20 yrs.', '100 yrs.', '200 yrs.', 'B', 'Agriculture', 'Agricultural Laws And Reforms'),
+(227, 'According to the Land Use Decree, what is required before someone can own and use land in Nigeria?', 'Permission from the community.', 'Application to the government, payment, and issuance of a Certificate of Occupancy.', 'Purchase from a landowner.', 'Inheritance from a family member.', 'B', 'Agriculture', 'Agricultural Laws And Reforms'),
+(228, 'What is a disadvantage of the land tenure by inheritance system in Nigeria?', 'It leads to excessive land fragmentation', 'Large-scale commercial agriculture can be practiced', 'Land can be used as collateral for loans', 'Land is readily available for everybody', 'A', 'Agriculture', 'Agricultural Laws And Reforms'),
+(229, 'Which type of land tenure system allows every member of a community to use the land for agriculture but prohibits selling any portion of it?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'B', 'Agriculture', 'Agricultural Laws And Reforms'),
+(230, 'What is a disadvantage of land tenure by gift or pledge?', 'Plantation agriculture cannot be practiced.', 'It can be used as collateral to secure loans.', 'It ensures maximum land use.', 'Ownership of the land is never challenged.', 'A', 'Agriculture', 'Agricultural Laws And Reforms'),
+(231, 'What is the main aim of the Land Use Decree in Nigeria?', 'Discouraging large-scale farming.', 'Promoting proper, productive, and efficient land use.', 'Simplifying land ownership.', 'Encouraging land fragmentation.', 'B', 'Agriculture', 'Agricultural Laws And Reforms'),
+(232, 'The government may revoke the land allocation of a tenant at will of government fails to pay the rent for the land allocated by the government? True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Agricultural Laws And Reforms'),
+(233, 'Tenants at will of government allows farmers to easily have access to land but they cannot use it as collateral for loans. True or false', 'False.', 'True.', 'Nil.', 'Nil.', 'B', 'Agriculture', 'Agricultural Laws And Reforms'),
+(234, 'What factor affects land availability related to population?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'B', 'Agriculture', 'Land and Its Use'),
+(235, 'Which of the following is not an agricultural use of land?', 'Production of crops.', 'Housing construction.', 'Grazing area for livestock.', 'Forestry.', 'B', 'Agriculture', 'Land and Its Use'),
+(236, 'Which type of soil is suitable for farming?', 'Loamy Soil.', 'Clay Soil.', 'Silt Soil.', 'Sandy Soil.', 'A', 'Agriculture', 'Land and Its Use'),
+(237, 'What do agro-allied industries depend on for their raw materials?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'C', 'Agriculture', 'Land and Its Use'),
+(238, 'What role do industries play in relation to agriculture?', 'Industries do not impact agriculture.', 'Industries rely entirely on agriculture for raw materials.', 'Industries compete with agriculture for labour.', 'Industries provide food for agricultural workers.', 'B', 'Agriculture', 'Land and Its Use'),
+(239, 'What does \"heterogeneous\" mean in the context of land?', 'All land has the same value.', 'No land is suitable for agriculture.', 'Land varies in value and characteristics\"Heterogeneous\" means that land varies in its characteristics and value from one location to another. No two pieces of land are exactly the same in terms of suitability for different uses.\"Heterogeneous\" means that land varies in its characteristics and value from one location to another. No two pieces of land are exactly the same in terms of suitability for different uses.', 'Land cannot be moved.', 'C', 'Agriculture', 'Land and Its Use'),
+(240, 'What is the primary characteristic of land?', 'It is a man-made resource.', 'It is subject to diminishing returns.', 'It can be moved easily.', 'It has a fixed supply.', 'B', 'Agriculture', 'Land and Its Use'),
+(241, 'What is the reward for land called?', 'Wages.', 'Interest.', 'Profit.', 'Rent.', 'D', 'Agriculture', 'Land and Its Use'),
+(242, 'Which non-agricultural use of land involves the extraction of minerals?', 'Mining.', 'Farming.', 'Leasing.', 'Construction.', 'A', 'Agriculture', 'Land and Its Use'),
+(243, 'What do industries provide for agriculture in terms of machinery?', 'Medical equipment.', 'Tractors and ploughs.', 'None of the above.', 'Computers.', 'B', 'Agriculture', 'Land and Its Use'),
+(244, 'How many major groups are rocks classified into based on their formation and appearance?', 'Five.', 'Four.', 'Three.', 'Two.', 'C', 'Agriculture', 'Rock Formation'),
+(245, 'What is a rock defined as?', 'A combination of different mineral elements.', 'A naturally occurring solid substance made of minerals.', 'Any mineral material found on the Earth surface.', 'A type of soil formation process.', 'B', 'Agriculture', 'Rock Formation'),
+(246, 'Igneous rocks do not occur in layers and are hard and impervious. True or false', 'False.', 'True.', 'Nil.', 'Nil.', 'B', 'Agriculture', 'Rock Formation'),
+(247, 'Metamorphic rocks form when existing rocks, whether igneous or sedimentary. True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Rock Formation'),
+(248, 'Sedimentary rocks are formed by the gradual accumulation and consolidation of sediments. True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Rock Formation'),
+(249, 'What types of rocks are formed from the remains of living organisms?', 'Igneous.', 'Coal.', 'Metamorphic', 'Sedimentary.', 'A', 'Agriculture', 'Rock Formation'),
+(250, '___________ rock forms when molten magma solidifies slowly before reaching the Earth surface?', 'Igneous.', 'Coal.', 'Metamorphic.', 'Sedimentary.', 'C', 'Agriculture', 'Rock Formation'),
+(251, 'What is the mode of formation for igneous rocks?', 'Accumulation of organic matter.', 'Compression and heat under the Earth crust.', 'Cooling and solidification of molten magma.', 'Deposition of sediments over time.', 'A', 'Agriculture', 'Rock Formation'),
+(252, 'Which process of rock weathering is characterized by the action of temperature, ice, rainfall, wind, and pressure?', 'Chemical process.', 'Physical process.', 'Biological process.', 'Geological process.', 'B', 'Agriculture', 'Rock Formation'),
+(253, 'What type of weathering process involves the reaction of rocks with oxygen from the atmosphere?', 'Physical process.', 'Solution.', 'Biological process.', 'Chemical process.', 'D', 'Agriculture', 'Rock Formation'),
+(254, 'Which nutrient is essential for the synthesis of chlorophyll?', 'Magnesium.', 'Potassium.', 'Phosphorus.', 'Calcium.', 'A', 'Agriculture', 'Plant Nutrients And Nutrient Cycle'),
+(255, 'Which nutrient is essential for the normal growth of root tips and helps in controlling toxicity of certain ions?', 'Nitrogen.', 'Sodium.', 'Silicon.', 'Calcium.', 'A', 'Agriculture', 'Plant Nutrients And Nutrient Cycle'),
+(256, '__________ are nutrients required by crops in large quantities.', 'Micronutrients.', 'Mineral Nutrients.', 'Macronutrients.', 'Organic Nutrients.', 'C', 'Agriculture', 'Plant Nutrients And Nutrient Cycle'),
+(257, 'What is one way to conserve water in the soil?', 'Increasing water-run-off.', 'Mulching.', 'Adding weeds to increase transpiration.', 'Removing organic matter.', 'B', 'Agriculture', 'Plant Nutrients And Nutrient Cycle'),
+(258, 'What is a common deficiency symptom of potassium in plants?', 'Yellowing of leaves.', 'Stunted growth.', 'Premature loss of leaves.', 'Poor root development.', 'A', 'Agriculture', 'Plant Nutrients And Nutrient Cycle'),
+(259, 'How is carbon dioxide removed from the air in the carbon cycle?', 'Mainly by photosynthesis.', 'By the respiration of plants and animals.', 'Through diffusion from oceans.', 'Through volcanic eruptions.', 'B', 'Agriculture', 'Plant Nutrients And Nutrient Cycle'),
+(260, 'Which form of water exists in the soil and is not available to plants?', 'Infiltration water.', 'Gravitational water.', 'Capillary water.', 'Hygroscopic water.', 'D', 'Agriculture', 'Plant Nutrients And Nutrient Cycle'),
+(261, 'Plant nutrients are classified into how many. ', 'Two.', 'Seventeen.', 'Three.', 'Eighteen.', 'A', 'Agriculture', 'Plant Nutrients And Nutrient Cycle'),
+(262, 'Which process in the nitrogen cycle converts ammonium compounds into nitrites and nitrates?', 'Nitrogen Fixation.', 'Denitrification.', 'Ammonification.', 'Nitrification.', 'D', 'Agriculture', 'Plant Nutrients And Nutrient Cycle'),
+(263, 'One of the ways by which nitrogen is added to the soil is through Denitrification. True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'B', 'Agriculture', 'Plant Nutrients And Nutrient Cycle'),
+(264, 'What is irrigation?', 'Soil tillage.', 'Artificial application of water for farming.', 'Crop rotation.', 'Natural rainfall.', 'B', 'Agriculture', 'Irrigation'),
+(265, '________ irrigation system sprays water from the air like rain through nozzles under pressure?', 'Surface irrigation.\n', 'Sub-surface irrigation.\n', 'Overhead irrigation.\n', 'Drip irrigation.\n', 'C', 'Agriculture', 'Irrigation'),
+(266, 'In ___irrigation system, water from rivers, dams or stream flows along the surface of the land to the farmland.', 'Overhead irrigation.\n', 'Drip irrigation.\n', 'Sub-surface irrigation.', 'Surface irrigation.\n', 'D', 'Agriculture', 'Irrigation'),
+(267, 'What is the main disadvantage of drip irrigation?', 'Even water distribution on sloppy farmland.', 'High water efficiency.', 'Expensive setup and maintenance.', 'Low cost.', 'C', 'Agriculture', 'Irrigation'),
+(268, 'There are _______ types of irrigation systems. ', '4.', '3.', '2.', '5.', 'B', 'Agriculture', 'Irrigation'),
+(269, 'Which factor is NOT considered when determining the type of irrigation system to use?', 'Proximity to markets.', 'Availability of water.', 'Type of crop.', 'Slope of the land.', 'A', 'Agriculture', 'Irrigation'),
+(270, 'Irrigation is the artificial application of _______ to soil?', 'Manure.', 'Water.', 'Sunlight, to enable plants produce food.', 'Nutrient.', 'B', 'Agriculture', 'Irrigation'),
+(271, 'What is one advantage of surface irrigation?', 'Suitable for sandy soil.', 'Heavy flooding tolerance.', 'Low evaporation losses.', 'Expensive setup.', 'C', 'Agriculture', 'Irrigation'),
+(272, 'In________________ irrigation system, water is supplied to the farmland above the surface of the soil.', 'Drip irrigation.', 'Sub-surface irrigation.', 'Overhead irrigation.', 'Surface irrigation.', 'D', 'Agriculture', 'Irrigation'),
+(273, 'Which irrigation system is suitable for hilly terrain?', 'Drip irrigation.', 'Sub-surface irrigation.', 'Overhead irrigation.', 'Surface irrigation.', 'A', 'Agriculture', 'Irrigation'),
+(274, 'Which of the following is a disadvantage of surface drainage?', 'It does not pose any threat to machines.', 'It is expensive to install and maintain.', 'All of the above.', 'It is difficult to construct.', 'D', 'Agriculture', 'Drainage'),
+(275, 'What is the process of removing excess water from the soil artificially to promote good farming activities called?', 'Irrigation.', 'Fertilization.', 'Drainage.', 'Tillage.', 'C', 'Agriculture', 'Drainage'),
+(276, 'One of the advantages of sub-surface drainage is that high values of crops are grown. True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Drainage'),
+(277, 'Which of the following are the benefits of drainage?', 'All of the above.', 'Regaining waterlogged soil for crop production.', 'Improving soil aeration for good root respiration.', 'Improving soil structure and water holding capacity.', 'A', 'Agriculture', 'Drainage'),
+(278, 'Which type of drainage system can leave the field free from surface obstruction?', 'Open drainage.', 'subsurface drainage.', 'closed drainage.', 'Surface drainage.', 'B', 'Agriculture', 'Drainage'),
+(279, 'What are the two main types of drainage?', 'None of the above.', 'Surface drainage and subsurface drainage.', 'Natural drainage and artificial drainage.', 'Open drainage and closed drainage.', 'B', 'Agriculture', 'Drainage'),
+(280, 'it is important to consider the type of soil when choosing drainage system. True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Drainage'),
+(281, 'Which of the following is an advantage of surface drainage?', 'It is relatively easy to construct.', 'It is cheaper than the subsurface drainage system.', 'None of the above.', 'Both A and B.', 'D', 'Agriculture', 'Drainage'),
+(282, 'The primary purpose of drainage in agriculture does not include removing excess water from the soil. True or false', 'False.', 'True.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Drainage'),
+(283, 'There are _______ main types of drainage system. ', '3.', '5.', '4.', '2.', 'D', 'Agriculture', 'Drainage'),
+(284, 'What is the primary function of an emasculator in farming?', 'Harvesting crops.', 'Castrating male animals.', 'Spreading manure.', 'Pruning branches.', 'B', 'Agriculture', 'Simple Farm Tools'),
+(285, 'Spade and ________ has a long wooden handle ending with flat metal blade.', 'Shovel.', 'Trowel.', 'Rake.', 'Hand Fork.', 'A', 'Agriculture', 'Simple Farm Tools'),
+(286, '________ is a scissors like shaped tool consisting of two short metal blades.', 'Trowel.', 'Secateurs.', 'Shovel.', 'Hand Fork.', 'B', 'Agriculture', 'Simple Farm Tools'),
+(287, 'Which farm tool is best suited for digging and turning soil?', 'Secateurs.', 'Garden fork.', 'Ахе.', 'Mallet.', 'B', 'Agriculture', 'Simple Farm Tools'),
+(288, '______metal parts helps prevent rust and corrosion.', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'C', 'Agriculture', 'Simple Farm Tools'),
+(289, 'What should be done to wooden parts of farm tools to prevent termite damage?', 'Sharpen them regularly.', 'Apply oil regularly.', 'Paint them when storing for long periods.', 'Keep them clean.', 'C', 'Agriculture', 'Simple Farm Tools'),
+(290, 'The instrument used to castrate male animals is called____________?', 'Emasculator.', 'Mower.', 'Rotary Cutter.', 'Harrow.', 'A', 'Agriculture', 'Simple Farm Tools'),
+(291, 'How many prongs or teeth does a typical garden fork have? ', 'Two.', 'Four.', 'Seven.', 'Three.', 'B', 'Agriculture', 'Simple Farm Tools'),
+(292, 'What is the primary purpose of a cutlass in farming?', 'Harvesting crops.', 'Planting seeds.', 'Digging holes for irrigation.', 'Weeding and clearing land.', 'D', 'Agriculture', 'Simple Farm Tools'),
+(293, 'What is the primary function of incubators in agriculture?', 'To harvest crops.', 'To hatch fertilized eggs artificially.', 'To spray chemicals on crops.', 'To extract milk from cattle.', 'B', 'Agriculture', 'Farm Machinery And Implements'),
+(294, 'What is the primary function of tree pullers compared to bulldozers in land preparation?', 'Tree pullers are less prone to soil erosion.', 'Tree pullers destroy soil structure.', 'Tree pullers remove the fertile topsoil.', 'Tree pullers compress the soil.', 'A', 'Agriculture', 'Farm Machinery And Implements'),
+(295, 'Which farm implement is used for the initial preparation of the land?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'B', 'Agriculture', 'Farm Machinery And Implements'),
+(296, 'What is the primary purpose of shellers in agriculture?', 'To extract milk from cattle.', 'To plough the land.', 'To level the ground.', 'To remove seeds from husks or cobs.', 'D', 'Agriculture', 'Farm Machinery And Implements'),
+(297, 'Which of the following is NOT a tractor-coupled implement?', 'Plough.', 'Seeder.', 'Bulldozer.', 'Harrow.', 'B', 'Agriculture', 'Farm Machinery And Implements'),
+(298, 'The machine that is used for clearing land, leveling the ground, and constructing roads is called_________?', 'Bulldozer.', 'Plough.', 'Harrow.', 'Tractor.', 'A', 'Agriculture', 'Farm Machinery And Implements'),
+(299, 'What is the primary function of a milking machine in agriculture?', 'To level the ground.', 'To extract fresh milk from cattle.', 'To remove seeds from husks.', 'To plough the land.', 'B', 'Agriculture', 'Farm Machinery And Implements'),
+(300, 'What is the primary function of a bulldozer?', 'For milking cattle.', 'For clearing bushes.', 'For planting seeds.', 'For harvesting crops.', 'B', 'Agriculture', 'Farm Machinery And Implements'),
+(301, 'Hydraulic control system is NOT a part of a tractor. True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Farm Machinery And Implements'),
+(302, 'The machine that reduces the moisture content of crops and animal products is called ___________?', 'Dryer.', 'Milking machine.', 'Harrow.', 'Plough.', 'A', 'Agriculture', 'Farm Machinery And Implements'),
+(306, 'What are the prospects of mechanization in agriculture?', 'Development of expensive machines.', 'Increased land tenure issues.', 'Promotion of small-scale farming.', 'Farmers pooling resources to buy machines.', 'B', 'Agriculture', 'Farm Power'),
+(307, 'Review of land tenure systems can help address the limitation of inadequate technical know-how in farm mechanization? True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Farm Power'),
+(308, 'What is the primary objective of farm mechanization in agriculture?', 'Increase soil fertility.', 'Reduce human labour.', 'Promote crop diversity.', 'Enhance crop quality.', 'B', 'Agriculture', 'Farm Power'),
+(309, 'Farm mechanization is suitable for all crops. True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Farm Power'),
+(310, 'The main disadvantage of using farm machinery in agriculture includes Increase in the cost of production. True or false.', 'False.', 'True.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Farm Power'),
+(311, 'What is one of the disadvantages of farm mechanization?', 'Reduced labor cost.', 'Soil compaction.', 'Air purification.', 'Enhanced soil structure.', 'B', 'Agriculture', 'Farm Power'),
+(312, 'Which source of farm power uses animal dung and urine to generate methane gas?', 'Nil.', 'Nil.', 'Nil.', 'Nil.', 'C', 'Agriculture', 'Farm Power'),
+(313, 'One of the advantages of wind power in agriculture is that it is readily available. True or false', 'True.', 'False.', 'Nil.', 'Nil.', 'A', 'Agriculture', 'Farm Power'),
+(314, 'What is the definition of farm power?', 'The ability to carry out farming operations.', 'The rate of doing work.', 'The energy source for electrical appliances.', 'The expenditure of energy.', 'B', 'Agriculture', 'Farm Power'),
+(315, 'What is one of the disadvantages of human power in agriculture?', 'High output per hour.', 'Low labour demand.', 'High intelligence requirement.', 'Exposure to harsh weather conditions.', 'D', 'Agriculture', 'Farm Power'),
+(316, 'What is the primary use of forage crops?', 'Livestock feeds.', 'Preventing erosion.', 'Making green manure.', 'Roofing farm steads.', 'A', 'Agriculture', 'Pasture and Forage Crops'),
+(317, 'Which of the following is NOT a use of forage crops?', 'Livestock feed.', 'Weed control.', 'Construction materials.', 'Cover crops.', 'B', 'Agriculture', 'Pasture and Forage Crops'),
+(318, 'What quality must a good pasture plant possess to be considered ideal for livestock feeding?', 'High leaf to stem ratio.', 'Ability to withstand extreme climatic conditions.', 'Ability to regenerate fast after being browsed.', 'High resistance to pests and diseases.', 'C', 'Agriculture', 'Pasture and Forage Crops');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `topics`
+--
+
+CREATE TABLE `topics` (
+  `id` int(11) NOT NULL,
+  `web_id` varchar(255) NOT NULL,
+  `topic` varchar(500) NOT NULL,
+  `subject` varchar(500) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `topics`
+--
+
+INSERT INTO `topics` (`id`, `web_id`, `topic`, `subject`) VALUES
+(1, 'comp', 'Comprehension and Summary', 'English'),
+(2, 'text', 'Reading Text', 'English'),
+(3, 'word', 'Word Classes', 'English'),
+(4, 'phrases', 'Phrases and Clauses', 'English'),
+(5, 'concord', 'Concord', 'English'),
+(6, 'tags', 'Question Tags', 'English'),
+(7, 'oral', 'Oral Forms', 'English'),
+(22, 'intro', 'Introduction to Accounting', 'Accounting'),
+(23, 'not', 'Account For Not Profit Making', 'Accounting'),
+(24, 'error', 'Correction Of Errors', 'Accounting'),
+(25, 'fix', 'Depreciation of Fixed Assets', 'Accounting'),
+(26, 'entry', 'Principle Of Double Entry', 'Accounting'),
+(27, 'stock', 'Stock Valuation', 'Accounting'),
+(28, 'trial', 'Trial Balance', 'Accounting'),
+(29, 'cash', 'Cash Book', 'Accounting'),
+(30, 'data', 'Introduction to Data Processing', 'Accounting'),
+(31, 'public', 'Public Sector Accounting', 'Accounting'),
+(32, 'purchase', 'Purchase Of Business', 'Accounting'),
+(33, 'ledger', 'The Ledger', 'Accounting'),
+(34, 'company', 'Company Account', 'Accounting'),
+(35, 'issue', 'Issue Of Shares', 'Accounting'),
+(36, 'agric', 'Meaning And Importance Of Agriculture', 'Agriculture'),
+(37, 'laws', 'Agricultural Laws And Reforms', 'Agriculture'),
+(38, 'land', 'Land and Its Use', 'Agriculture'),
+(39, 'rock', 'Rock Formation', 'Agriculture'),
+(40, 'plant', 'Plant Nutrients And Nutrient Cycle', 'Agriculture'),
+(41, 'water', 'Irrigation', 'Agriculture'),
+(42, 'drain', 'Drainage', 'Agriculture'),
+(43, 'farm', 'Simple Farm Tools', 'Agriculture'),
+(44, 'machine', 'Farm Machinery And Implements', 'Agriculture'),
+(46, 'power', 'Farm Power', 'Agriculture'),
+(47, 'pasture', 'Pasture and Forage Crops', 'Agriculture'),
+(48, 'forest', 'Forest Management', 'Agriculture'),
+(49, 'flower', 'Floriculture', 'Agriculture'),
+(50, 'crops', 'Disease of Crops', 'Agriculture'),
+(51, 'pest', 'Pest Of Crops', 'Agriculture'),
+(52, 'weed', 'Weeds', 'Agriculture'),
+(53, 'class', 'Classification', 'Biology'),
+(54, 'life', 'Organization Of Life', 'Biology'),
+(55, 'transport', 'Transport System', 'Biology'),
+(56, 'respire', 'Respiratory System', 'Biology'),
+(57, 'homo', 'Homeostasis', 'Biology'),
+(58, 'nerve', 'Nervous Co-ordination', 'Biology'),
+(59, 'sense', 'Sense Organs', 'Biology'),
+(60, 'produce', 'Reproduction', 'Biology'),
+(61, 'p.nutri', 'Plant Nutrition', 'Biology'),
+(62, 'a.nutri', 'Animal Nutrition', 'Biology'),
+(63, 'habit', 'Habitat', 'Biology'),
+(64, 'health', 'Man And Health', 'Biology'),
+(65, 'vary', 'Variation', 'Biology'),
+(66, 'gene', 'Genetics', 'Biology'),
+(67, 'evolve', 'Evolution', 'Biology'),
+(68, 'chem', 'Introduction', 'Chemistry'),
+(69, 'nature', 'Nature Of Matter', 'Chemistry'),
+(70, 'gas', 'Gas Laws', 'Chemistry'),
+(71, 'acid', 'Acids', 'Chemistry'),
+(72, 'base', 'Bases', 'Chemistry'),
+(73, 'salt', 'Salts', 'Chemistry'),
+(74, 'oxygen', 'Oxygen', 'Chemistry'),
+(75, 'sodium', 'Sodium', 'Chemistry'),
+(76, 'flame', 'Air and Flame', 'Chemistry'),
+(77, 'radio', 'Radioactivity', 'Chemistry'),
+(78, 'c.water', 'Water', 'Chemistry'),
+(79, 'carb', 'Carbohydrates', 'Chemistry'),
+(80, 'fats', 'Fats and Oils', 'Chemistry'),
+(81, 'protein', 'Proteins', 'Chemistry'),
+(82, 'organic', 'Organic Chemistry', 'Chemistry'),
+(83, 'device I', 'Computing Devices I', 'Computer'),
+(84, 'device II', 'Computing Devices II', 'Computer'),
+(85, 'ethics', 'Computer Ethics', 'Computer'),
+(86, 'hard', 'Computer Hardware', 'Computer'),
+(87, 'gates', 'Logic Gates', 'Computer'),
+(88, 'software', 'Computer Software', 'Computer'),
+(89, 'word', 'Word Processing', 'Computer'),
+(90, 'sheet', 'Spreadsheet', 'Computer'),
+(91, 'graph', 'Graphics', 'Computer'),
+(92, 'files', 'Managing Computer Files', 'Computer'),
+(93, 'boot', 'Booting', 'Computer'),
+(94, 'ict', 'ICT', 'Computer'),
+(95, 'network', 'Networking', 'Computer'),
+(96, 'flow', 'Algorithm and Flowchart', 'Computer'),
+(97, 'cycle', 'System Development Cycle', 'Computer'),
+(98, 'economics', 'Introduction To Economics', 'Economics'),
+(99, 'tools', 'Basic Tools For Economic Analysis', 'Economics'),
+(100, 'growth', 'Economic Growth And Development', 'Economics'),
+(101, 'econ', 'Economic Systems', 'Economics'),
+(102, 'theories', 'Factors Of Production and Their Theories', 'Economics'),
+(103, 'institution', 'Financial Institution', 'Economics'),
+(104, 'industry', 'Industry and Industrialization', 'Economics'),
+(105, 'inflation', 'Inflation', 'Economics'),
+(106, 'money', 'Money', 'Economics'),
+(107, 'income', 'National Income', 'Economics'),
+(108, 'resources', 'Natural Resources and The Nigerian Economy', 'Economics'),
+(109, 'population', 'Population', 'Economics'),
+(110, 'production', 'Production', 'Economics'),
+(111, 'finance', 'Public Finance', 'Economics'),
+(112, 'business', 'Business Organizations', 'Economics'),
+(113, 'geography', 'Introduction To Geography', 'Geography'),
+(114, 'earth', 'The Structure Of the Earth', 'Geography'),
+(115, 'rocks', 'Rocks', 'Geography'),
+(116, 'mountain', 'Mountain', 'Geography'),
+(117, 'plateau', 'Plateau', 'Geography'),
+(118, 'environment', 'Environment', 'Geography'),
+(119, 'weather', 'Weather', 'Geography'),
+(120, 'climate', 'Climate', 'Geography'),
+(121, 'wind', 'Action Of Wind', 'Geography'),
+(122, 'glacial', 'Glacial Actions', 'Geography'),
+(123, 'waves', 'Action Of Waves', 'Geography'),
+(124, 'volcano', 'Volcanicity', 'Geography'),
+(125, 'transport', 'Transportation', 'Geography'),
+(126, 'position', 'Nigeria Location and Position', 'Geography'),
+(127, 'nigeria', 'Population Of Nigeria', 'Geography'),
+(128, 'concept', 'Basic Concepts Of Government', 'Government'),
+(129, 'arms', 'Arms Of Government', 'Government'),
+(130, 'citizen', 'Citizenship', 'Government'),
+(131, 'constitution', 'Constitution', 'Government'),
+(132, 'policy', 'Foreign Policy', 'Government'),
+(133, 'forms', 'Forms Of Government', 'Government'),
+(134, 'intel', 'International Organizations', 'Government'),
+(135, 'military', 'Military Rule In Nigeria', 'Government'),
+(136, 'parties', 'Political Parties And Systems', 'Government'),
+(137, 'pre', 'Pre-Colonial Political Systems', 'Government'),
+(138, 'colony', 'Process Of Decolonization', 'Government'),
+(139, 'legislation', 'Processes Of Legislation', 'Government'),
+(140, 'governance', 'Structure Of Governance', 'Government'),
+(141, 'federalism', 'Structure Of Nigerian Federalism', 'Government'),
+(142, 'civil', 'The Civil Service', 'Government'),
+(143, 'drama', 'Drama Genre', 'Literature'),
+(144, 'africa', 'African Drama', 'Literature'),
+(145, 'non', 'Non-African Drama', 'Literature'),
+(146, 'prose', 'Prose Genre', 'Literature'),
+(147, 'heights', 'Wuthering Heights', 'Literature'),
+(148, 'man', 'Invisible Man', 'Literature'),
+(149, 'genre', 'Poetry Genre', 'Literature'),
+(150, 'black', 'Black Woman', 'Literature'),
+(151, 'led', 'The Leader and The Led', 'Literature'),
+(152, 'bat', 'Bat', 'Literature'),
+(153, 'poplars', 'Binsey Poplars', 'Literature'),
+(154, 'good', 'The Good Morrow', 'Literature'),
+(155, 'bird', 'The Caged Bird', 'Literature'),
+(156, 'number', 'Number Bases', 'Mathematics'),
+(157, 'fraction', 'Fraction', 'Mathematics'),
+(158, 'indices', 'Indices', 'Mathematics'),
+(159, 'log', 'Logarithms', 'Mathematics'),
+(160, 'sets', 'Sets', 'Mathematics'),
+(161, 'surd', 'Surds', 'Mathematics'),
+(162, 'poly', 'Polynomials', 'Mathematics'),
+(163, 'lines', 'Angle and Lines', 'Mathematics'),
+(164, 'loci', 'Loci', 'Mathematics'),
+(165, 'trig', 'Trigonometry', 'Mathematics'),
+(166, 'differ', 'Differentiation', 'Mathematics'),
+(167, 'integer', 'Integration', 'Mathematics'),
+(168, 'stats', 'Statistics', 'Mathematics'),
+(169, 'combine', 'Permutation And Combination', 'Mathematics'),
+(170, 'prob', 'Probability', 'Mathematics'),
+(171, 'induction', 'Introduction', 'Physics'),
+(172, 'motion', 'Motion', 'Physics'),
+(173, 'energy', 'Energy', 'Physics'),
+(174, 'solid', 'Solids And Fluids', 'Physics'),
+(175, 'astro', 'Astrophysics', 'Physics'),
+(176, 'temp', 'Temperature And Heat', 'Physics'),
+(177, 'heat', 'Heat Energy', 'Physics'),
+(178, 'wave', 'Waves', 'Physics'),
+(179, 'sound', 'Sound Waves', 'Physics'),
+(180, 'light', 'Light', 'Physics'),
+(181, 'gravity', 'Gravitational Field', 'Physics'),
+(182, 'electric', 'Electric Field', 'Physics'),
+(183, 'current', 'Current Electricity', 'Physics'),
+(184, 'fields', 'Magnetic Fields', 'Physics'),
+(185, 'parad', 'Wave Particle Paradox', 'Physics');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `user`
+--
+
+CREATE TABLE `user` (
+  `id` int(11) NOT NULL,
+  `username` text NOT NULL,
+  `phone` bigint(11) NOT NULL,
+  `email` varchar(200) NOT NULL,
+  `pass_word` varchar(9) NOT NULL,
+  `Reg_date` datetime NOT NULL DEFAULT current_timestamp()
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `user`
+--
+
+INSERT INTO `user` (`id`, `username`, `phone`, `email`, `pass_word`, `Reg_date`) VALUES
+(1, 'kabir Marzooq', 9126626571, ' markabir8@gmail.com', 'marzooq90', '2024-07-04 18:20:15'),
+(2, 'Kabir Fadillah', 7055186224, ' kabirfady2@gmail.com', 'fadykifa2', '2024-07-04 18:25:08'),
+(3, 'yusuf aliyu', 4056789233, ' alexisviny20.04.23@gmail.com', 'yusuf1234', '2024-07-04 18:39:08'),
+(4, 'itopa victor', 9123478456, ' itoaidakoriko@gmail.com', '1top14589', '2024-07-04 18:58:36'),
+(5, 'abubakar sani', 9023455893, ' abu123456@gmail.com', 'sani34567', '2024-07-04 22:37:03'),
+(6, 'Spongebob Squarepants', 3045767898, ' sponge@gmail.com', 'pineapple', '2024-07-06 13:23:44'),
+(7, 'Ahmed Abu Asaka', 7030817307, ' asaka143@gmail.com', 'Asaka1223', '2024-10-23 23:25:15'),
+(8, 'Azad Favour', 9125793103, ' favour567@gmail.com', 'sdeiot454', '2024-10-23 23:32:00'),
+(9, 'Adavize Mohammed', 7037411235, ' mohammed@gmail.com', 'adavize34', '2024-10-23 23:39:52'),
+(10, 'Abdulazeez Shobanke', 9125690389, ' azeez34@gmail.com', 'engi34567', '2024-11-26 23:31:40'),
+(11, 'Fareedah Taylor', 9063843092, ' fareetay05@gmail.com', 'fareetay5', '2024-11-30 23:55:55');
+
+--
+-- Indexes for dumped tables
+--
+
+--
+-- Indexes for table `exam`
+--
+ALTER TABLE `exam`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `topics`
+--
+ALTER TABLE `topics`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `user`
+--
+ALTER TABLE `user`
+  ADD PRIMARY KEY (`id`),
+  ADD UNIQUE KEY `phone` (`phone`),
+  ADD UNIQUE KEY `email` (`email`),
+  ADD UNIQUE KEY `pass_word` (`pass_word`),
+  ADD UNIQUE KEY `username` (`username`) USING HASH;
+
+--
+-- AUTO_INCREMENT for dumped tables
+--
+
+--
+-- AUTO_INCREMENT for table `exam`
+--
+ALTER TABLE `exam`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=319;
+
+--
+-- AUTO_INCREMENT for table `topics`
+--
+ALTER TABLE `topics`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=186;
+
+--
+-- AUTO_INCREMENT for table `user`
+--
+ALTER TABLE `user`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
+COMMIT;
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;

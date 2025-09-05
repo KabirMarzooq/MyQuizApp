@@ -1,0 +1,396 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-image: url('../images/pik');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    font-family: Tahoma ;
+    background-attachment: fixed;
+    margin: auto;
+}
+
+li:hover{
+    font-size: 1.1em;
+}
+
+a:hover{
+    font-size: 1.1em;
+}
+
+.what{
+    z-index: 999;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav ul{
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+nav li{
+    height: 50px;
+}
+
+li a{
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color:black;
+}
+nav a:hover{
+    background-color: transparent;
+    color: black;
+}
+.std{
+    margin-right: auto;
+    text-shadow: 3px 3px 5px rgb(40, 40, 41); 
+    font-size: x-large; 
+    font-family: Cooper Black;
+}
+
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    background-color: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+}
+.sidebar li{
+    width: 100%;
+
+}
+.sidebar a{
+    width: 100%;
+}
+.menu-button{
+    display: none;
+}
+@media(max-width: 1000px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-button{
+        display: block;
+    }
+}
+@media(max-width: 400px){
+    .sidebar{
+        width: 100%;
+    }
+}
+
+#type{
+    display: flex;
+    justify-content: center;
+}
+
+#writer{
+    font-family: Aachen BT;
+    font-size: 2rem;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.788);
+    margin-inline: auto;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 10px solid;
+    animation: typing 3s steps(22) forwards, blink 1s step-end infinite; 
+}
+
+@keyframes typing{
+    from{
+        width: 0;
+    }
+
+    to{
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    50%{
+        border-color: transparent;
+    }
+
+}
+
+#box3{
+    width: auto;
+    height: auto;
+    background-color: rgba(204, 204, 204, 0.356);
+    margin: auto;
+    overflow: auto;
+    padding: 50px;
+    box-shadow: 2px 2px 5px white;
+    display: flex;
+
+}
+
+#box{
+    background-color: black;
+    color: white;
+    text-wrap: nowrap;
+}
+
+div button:hover{
+    font-size: 1.1em;
+
+}
+
+#chart{
+    display:flex ;
+    justify-content: center;
+}
+
+#body{
+    overflow: hidden;
+}
+
+#p{
+    font-family: Bahnschrift Condensed;
+    color: white;
+    font-size: xx-large;
+}
+
+#sel1{
+    border-radius: 3%;
+    border: 6px;
+    border-color: black;
+    color: black;
+}
+
+#cont{
+    padding-top: 150px;
+}
+
+#act{
+    background-color: rgba(204, 204, 204, 0.356);
+    margin: auto;
+    padding: 20px;
+    overflow: auto;
+    box-shadow: 1px 1px 5px white;
+    animation-name: fadeIn;
+    animation-duration: 2s; 
+}
+
+@keyframes fadeIn{
+    50%{opacity: 0};
+ } 
+
+#dict{
+    height: 500px;
+    background-color: white;
+    margin: auto;
+    overflow: auto;
+    box-shadow: 1px 1px 5px white;
+}
+
+.head{
+    background-color: gray;
+}
+
+#lose{
+    padding: 10px;
+}
+
+#lose:hover{
+    font-size: 1.7em;
+
+}
+
+.p{
+    font-family: cooper black;
+    font-size: large;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    padding: 5px;
+}
+ 
+#input{
+    width: 600px;
+    padding: 20px;
+}
+
+hr{
+    background-color: black;
+    height: 1m;
+    margin-right: 15px;
+    margin-left: 15px;
+}
+
+#auto{
+    display: flex;
+    padding: 20px;
+}
+
+#aide{
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+#aid{
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+@media(max-width: 900px){
+    #auto{
+        display: block;
+        margin: 0;
+        padding: 0;
+    }
+
+    #four{
+        padding: 15px;
+    }
+
+    #box2 button{
+        display: block;
+        margin: 5px;
+    }
+}
+
+#a{
+    font-weight: 400;
+}
+
+#a :hover{
+    text-decoration: underline;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+#four a{
+    float: right;
+}
+
+@media(max-width: 400px){
+   #a p{
+    text-wrap: wrap;
+   }
+}
+
+#src{
+    width: 100px;
+    height: 100px;
+}
+
+#box2{
+    height: 500px;
+    background-color: rgba(204, 204, 204, 0.356);
+    margin: auto;
+    overflow: auto;
+    box-shadow: 2px 2px 5px white;
+}
+
+#box2 button:hover{
+    background-color: rgba(255, 255, 255, 0.877);
+    font-size: 1.2em;
+}
+
+#small{
+    font-family: cooper black;
+    font-style: oblique;
+    font-size: x-large;
+}
+
+#clas{
+    height: 500px;
+    overflow: auto;
+}
+
+#class{
+    height: 500px;
+    overflow: auto;
+}
+
+.menu{
+    display: none;
+}
+
+@media (max-width: 800px) {
+    #clas{
+        display: none;
+    }
+
+    #class{
+        display: block;
+    }
+
+    .menu{
+        display: block;
+    }
+}
+
+.bar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 350px;
+    z-index: 999;
+    background-color: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 10px;
+    overflow: auto;
+
+}
+
+.bar a{
+    width: 100%;
+}
+
+#div{
+    display: none;
+}
+
+footer a{
+    color: white;
+}
+
+footer a:hover{
+    color: white;
+    background-color: transparent;
+}
+
+::-webkit-scrollbar{
+    width: 15px;
+}
+
+::-webkit-scrollbar-track{
+    background: #d1e5ff;
+}
+
+::-webkit-scrollbar-thumb{
+    background: linear-gradient(rgba(1, 9, 129, 0.349),rgba(5, 247, 255, 0.658));
+    border-radius: 10px;
+}
+
+
